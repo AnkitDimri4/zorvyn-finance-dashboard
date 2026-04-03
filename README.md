@@ -8,7 +8,7 @@ This project is a clean, responsive finance dashboard built with **React**, **Vi
 
 ## 🔗 Assignment & Live Links
 
-> - **Assignment Portal:** (Zorvyn Screening Portal link)  
+> - **Assignment Portal:** https://screening.zorvyn.io/ 
 > - **GitHub Repository:**  `https://github.com/AnkitDimri4/zorvyn-finance-dashboard.git`  
 > - **Live Demo (Vercel):**  ``  
 
