@@ -1,7 +1,10 @@
 
 ---
 
-# Zorvyn Finance Dashboard UI
+<h1>
+  <img src="public/banknote.svg" alt="Zorvyn logo" height="28" style="vertical-align: middle; margin-right: 8px;" />
+  Zorvyn Finance Dashboard UI
+</h1>
 
 A clean, responsive **finance dashboard** built with **React**, **Vite**, **Tailwind CSS**, **Recharts**, **Context API**, and **Framer Motion**. It focuses on summary insights, transactions, role‑based UI, and a smooth user experience.
 
