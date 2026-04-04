@@ -37,7 +37,7 @@ export const ThemeToggle = () => {
           }`}
         />
       </span>
-      <span className="min-w-[40px] text-[11px] font-medium">
+      <span className="min-w-10 text-[11px] font-medium">
         {isDark ? 'Dark' : 'Light'}
       </span>
     </motion.button>
