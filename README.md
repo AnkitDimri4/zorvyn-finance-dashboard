@@ -1,19 +1,25 @@
 
-# 
+---
 
-Finance dashboard UI assignment for the **Frontend Developer Intern** position at **Zorvyn FinTech Pvt. Ltd.**  
-This project is a clean, responsive finance dashboard built with **React**, **Vite**, **Tailwind CSS**, **Recharts**, and **Context API**, focused on summary insights, transactions, and role-based UI.
+# Zorvyn Finance Dashboard UI
 
-***
+A clean, responsive **finance dashboard** built with **React**, **Vite**, **Tailwind CSS**, **Recharts**, **Context API**, and **Framer Motion**. It focuses on summary insights, transactions, role‑based UI, and a smooth user experience.
 
-## 🔗 Assignment & Live Links
+---
 
-> - **Assignment Portal:** https://screening.zorvyn.io/ 
-> - **GitHub Repository:**  `https://github.com/AnkitDimri4/zorvyn-finance-dashboard.git`  
-> - **Live Demo (Vercel):**  ``  
+## 🔗 Links
+
+> - **GitHub Repository:** https://github.com/AnkitDimri4/zorvyn-finance-dashboard.git  
+> - **Live Demo (Vercel):** 
+
+<img width="1059" height="1000" alt="Screenshot 2026-04-04 121311" src="https://github.com/user-attachments/assets/fb2b879f-e447-4535-a710-d1155c95fb02" />
+<img width="500" height="857" alt="image" src="https://github.com/user-attachments/assets/3043f610-cc9e-4870-a333-7678f82c3c62" />
+<img width="500" height="993" alt="image" src="https://github.com/user-attachments/assets/071f8576-d1c2-447a-8deb-2a0722a2e4e7" />
+<img width="1059" height="1000" alt="image" src="https://github.com/user-attachments/assets/dd5d2b38-cb9f-48f7-b936-f4f29bd9d528" />
+<img width="1059" height="1000" alt="Screenshot 2026-04-04 125315" src="https://github.com/user-attachments/assets/edf8c6ec-dd90-433f-a6e3-bc4bf18187c2" />
 
 
-***
+---
 
 ## Tech Stack & Tools
 
@@ -22,67 +28,85 @@ This project is a clean, responsive finance dashboard built with **React**, **Vi
   <img alt="Vite" src="https://img.shields.io/badge/Vite-latest-646CFF?logo=vite&logoColor=ffffff&style=for-the-badge" />
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=ffffff&style=for-the-badge" />
   <img alt="Recharts" src="https://img.shields.io/badge/Recharts-charts-ff6384?style=for-the-badge" />
+  <img alt="Framer Motion" src="https://img.shields.io/badge/Framer_Motion-animations-0055FF?logo=framer&logoColor=ffffff&style=for-the-badge" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-ESNext-F7DF1E?logo=javascript&logoColor=000000&style=for-the-badge" />
   <img alt="ESLint" src="https://img.shields.io/badge/ESLint-9-4B32C3?logo=eslint&logoColor=ffffff&style=for-the-badge" />
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=ffffff&style=for-the-badge" />
   <img alt="Vercel" src="https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=ffffff&style=for-the-badge" />
 </p>
 
-***
+---
 
 ## Objective
 
-Build a simple but expressive **finance dashboard interface** that allows a user to:
+Provide a **finance dashboard interface** where users can:
 
 - View a high-level financial summary (balance, income, expenses).  
 - Visualize trends over time and spending by category.  
 - Explore and filter a list of transactions.  
-- See basic **insights** about their spending.  
-- Experience a **role-based UI** (Viewer vs Admin) simulated purely on the frontend.
+- See basic insights about their spending.  
+- Switch between **Viewer** and **Admin** roles on the frontend.
 
-The focus is on **frontend architecture**, UI/UX, state management, and clear presentation of information.
+The focus is on frontend architecture, UI/UX, state management, and clear presentation of information.
 
-***
+---
 
 ## Features
 
-- **Dashboard Overview**
-  - Summary cards for **Total Balance**, **Total Income**, **Total Expenses**.
-  - Time-based chart showing **balance trend by month**.
-  - Category-wise chart showing **spending breakdown** by category.
+### Dashboard Overview
 
-- **Transactions Section**
-  - Transactions list with **date, description, category, type, amount**.
-  - **Filtering** by type (income/expense), category, and text search.
-  - **Sorting** by date and amount (toggle asc/desc).
-  - Emptystate messaging when filters match no records.
+- Summary cards for **Total Balance**, **Total Income**, **Total Expenses**.  
+- Time-based visualization: **balance trend by month**.  
+- Categorical visualization: **spending breakdown by category** (pie chart).
 
-- **Role-Based UI (Viewer vs Admin)**
-  - **Viewer**: read-only dashboard, cannot modify data.
-  - **Admin**: can add new transactions using a modal form.
-  - Role selection via a dropdown in the header, no backend required.
+### Transactions Section
 
-- **Insights Section**
-  - **Highest spending category** insight based on current filters.
-  - **Monthly expense comparison** (previous month vs current month) with direction and percentage change.
-  - Insights update dynamically when filters change.
+- Transactions table with **date, description, category, type, amount**.  
+- Filtering by type (income/expense), category, and search.  
+- Sorting by **date** and **amount** (asc/desc).  
+- Clear empty state when no records match filters.
 
-- **State Management**
-  - Centralized state using **React Context + hooks**:
-    - Transactions data
-    - Filters and sorting
-    - Selected role
-    - Derived data (filtered list, totals, chart data, insights)
+### Role-Based UI
 
-- **UI & UX**
-  - Clean dark-theme design with Tailwind CSS.
-  - Responsive layout for **mobile, tablet, and desktop**.
-  - Handling of **empty data** cases for charts, table, and insights.
-  - Subtle hover and layout polish for cards, buttons, and table rows.
+- **Viewer**: read-only access.  
+- **Admin**: can add new transactions via modal form.  
+- Role selection via header dropdown (`RoleSelector`) with no backend dependency.
 
-*(If you added extras like localStorage or export CSV, list them here too.)*
+### Insights Section
 
-***
+- **Highest spending category** based on current filters.  
+- **Monthly expense comparison** (previous vs current month) with direction and percentage change.  
+- Insights recalculate when filters or data change.
+
+### State Management
+
+- Centralized with **React Context + hooks** (`FinanceContext`):
+  - `transactions`, `addTransaction`.  
+  - `filters` and `setFilters`.  
+  - `sortBy`, `sortOrder`, `setSort`.  
+  - `role`, `theme`, `loading`.  
+  - Derived: `filteredTransactions`, `totals` (income, expenses, balance).
+
+### Data Persistence & Mock API
+
+- Initial data loaded from `public/transactions.json` (mock API style).  
+- On first load, data is stored in `localStorage` under `zorvyn_transactions` and reused later.  
+- `src/data/transactions.ts` provides `initialTransactions` as a fallback.
+
+### UI & UX
+
+- Dark-first, minimal design with Tailwind CSS.  
+- Responsive across mobile, tablet, and desktop.  
+- Loading skeletons for summary cards and charts.  
+- Graceful empty states for charts, table, and insights.  
+- Smooth entrance and hover animations via Framer Motion.
+
+### Extras
+
+- **Dark / Light theme toggle** (`ThemeToggle`) with theme stored in context (and optionally persisted).  
+- **Online / Offline indicator** (`OnlineIndicator`) using `useOnlineStatus` (listens to `online`/`offline` events via `navigator.onLine`).
+
+---
 
 ## Project Structure
 
@@ -90,157 +114,94 @@ The focus is on **frontend architecture**, UI/UX, state management, and clear pr
 zorvyn-finance-dashboard
 ├── index.html
 ├── package.json
-├── package-lock.json
 ├── vite.config.js
 ├── tailwind.config.js
 ├── postcss.config.js
 ├── eslint.config.js
-├── .gitignore
 ├── public/
 │   ├── banknote.svg
+│   ├── transactions.json        # mock transactions "API" data
 │   └── fonts/
 │       └── gerbil.otf
 └── src/
     ├── main.jsx
-    ├── App.tsx (or App.jsx)
+    ├── App.tsx
     ├── index.css
     ├── data/
-    │   └── transactions.ts
+    │   └── transactions.ts      # initialTransactions fallback
     ├── types/
     │   └── index.ts
     ├── context/
-    │   └── FinanceContext.tsx
+    │   └── FinanceContext.tsx   # central app state
     ├── utils/
-    │   └── aggregate.ts
+    │   └── aggregate.ts         # grouping & aggregation helpers
+    ├── hooks/
+    │   └── useOnlineStatus.ts   # online/offline status hook
     └── components/
         ├── layout/
         │   └── AppLayout.tsx
         ├── common/
-        │   └── RoleSelector.tsx
+        │   ├── AnimatedSection.tsx
+        │   ├── RoleSelector.tsx
+        │   ├── ThemeToggle.tsx
+        │   └── OnlineIndicator.tsx
         ├── dashboard/
         │   ├── SummaryCards.tsx
         │   ├── TimeChart.tsx
-        │   └── CategoryChart.tsx
+        │   ├── CategoryChart.tsx
+        │   └── DashboardOverview.tsx
         ├── transactions/
         │   ├── FiltersBar.tsx
         │   ├── TransactionsTable.tsx
+        │   ├── AddTransactionModal.tsx
         │   └── TransactionsSection.tsx
         └── insights/
             └── InsightsSection.tsx
 ```
 
-***
+---
 
-## Getting Started (Local Development)
+## Getting Started
 
-### 1. Clone the repository
+### 1. Clone and install
 
 ```bash
 git clone https://github.com/AnkitDimri4/zorvyn-finance-dashboard.git
 cd zorvyn-finance-dashboard
-```
-
-### 2. Install dependencies
-
-```bash
 npm install
 ```
 
-### 3. Run the development server
+### 2. Run dev server
 
 ```bash
 npm run dev
 ```
 
-Vite will print a local URL, for example:
+Open the printed URL (typically `http://localhost:5173`).
 
-- http://localhost:5173
-
-Open it in your browser to view the dashboard.
-
-***
-
-##  Build & Preview
-
-### Build for production
+### 3. Build & preview
 
 ```bash
 npm run build
-```
-
-- Output is generated in the `dist/` folder.
-
-### Preview the production build
-
-```bash
 npm run preview
 ```
 
-This serves the built app locally so you can test the production bundle.
-
-***
+---
 
 ## Implementation Notes
 
-- **Data & Mocking**
-  - All transactions are mock data, defined in `src/data/transactions.ts`.
-  - Data spans multiple months and categories to support time-based and category-based insights.
-  - No backend; everything is handled in-memory on the client.
-
-- **State Management**
-  - `FinanceContext` holds:
-    - `transactions`, `addTransaction` (for admin).
-    - `filters` (type, category, search) and `setFilters`.
-    - Sorting state (`sortBy`, `sortOrder`) and `setSort`.
-    - Derived `filteredTransactions` and `totals` (income, expenses, balance).
-  - Components consume context via a custom `useFinance` hook.
-
+- **Data flow**
+  - Load from `/transactions.json` → persist to `localStorage` → fallback to `initialTransactions` on error.  
 - **Charts**
-  - **TimeChart** uses Recharts' `LineChart` to visualize balance trend per month, with `groupByMonth` utility.
-  - **CategoryChart** uses `PieChart` to show spending distribution across categories, based on expenses only. [refine](https://refine.dev/blog/recharts/)
-
+  - `TimeChart`: `groupByMonth(filteredTransactions)` for monthly balance.  
+  - `CategoryChart`: `groupExpensesByCategory(filteredTransactions)` for expense distribution.  
 - **Insights**
-  - Highest spending category is computed by aggregating expenses per category and picking the maximum.
-  - Monthly comparison:
-    - Groups expenses by month.
-    - Compares the last two months and calculates direction and percentage change. [quadratichq](https://www.quadratichq.com/use-cases/category-spend-analysis-spot-overspending-save)
+  - `findHighestSpendingCategory` and `getMonthlyComparison` in `aggregate.ts`.  
+- **Online status**
+  - `useOnlineStatus` hook uses `online`/`offline` events to expose `isOnline` for `OnlineIndicator`.
 
-- **Role-Based UI**
-  - Role is stored in context (`viewer` or `admin`).
-  - Header `RoleSelector` allows switching between roles.
-  - Admin sees the **Add transaction** button and modal; viewer does not.
-  - This simulates RBAC behavior without backend logic. [dev](https://dev.to/victoryndukwu/a-practical-guide-to-role-based-permissions-in-react-1g4m)
+---
 
-- **Responsiveness & UX**
-  - Layout built with Tailwind CSS responsive utilities.
-  - Charts and table are wrapped in responsive containers.
-  - Empty states for charts, table, and insights when filters remove all data or when there is not enough data.
-
-***
-
-##  How to Review
-
-For the reviewer (Zorvyn FinTech):
-
-1. **Explore the live dashboard**
-   - Switch between **Viewer** and **Admin** roles.
-   - Add a transaction as Admin and observe updates in cards, charts, table, and insights.
-
-2. **Test transactions**
-   - Filter by type (income/expense), category, and search term.
-   - Sort by amount/date and verify order changes correctly.
-   - Check empty-state behavior by making filters very restrictive.
-
-3. **Check charts & insights**
-   - Confirm that the time-based chart and category chart respond to filters.
-   - Review the highest spending category and monthly comparison text for correctness.
-
-4. **Review code structure**
-   - Look at `FinanceContext` for state management.
-   - Inspect `dashboard`, `transactions`, and `insights` components for separation of concerns and reuse.
-   - Check utility functions in `utils/aggregate.ts` for data transformations.
-
-***
 
 ##  Author
 
@@ -250,22 +211,20 @@ Full‑Stack & AI Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-AnkitDimri4-black?logo=github)](https://github.com/AnkitDimri4)   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankit%20Dimri-blue?logo=linkedin)](https://linkedin.com/in/ankit-dimri-a6ab98263)   [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode)](https://leetcode.com/u/user4612MW/)
 
-
 ***
 
-##  Project Info
+## Project Info
 
 - **Project:** Zorvyn Finance Dashboard UI  
 - **Role:** Frontend / React Developer  
 - **Organization / Assignment:** Zorvyn FinTech Pvt. Ltd. – Frontend Developer Intern Screening Assignment  
-- **Stack:** React · Vite · Tailwind CSS · Recharts · Context API  
+- **Stack:** React · Vite · Tailwind CSS · Recharts · Context API · Framer Motion  
 - **Key Requirements:** Dashboard overview, visualizations, transactions list with filters, role-based UI, insights, responsive design, clean state management  
-- **Year:** 2026
+- **Year:** 2026  
 
-***
+---
 
 <div align="center">
 Built and designed by <strong>Ankit Dimri</strong> &copy; 2026
 </div>
-
 ***
