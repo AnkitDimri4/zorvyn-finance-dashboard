@@ -1,11 +1,19 @@
 import React, { useEffect, useState } from "react";
 import { useFinance } from "../../context/FinanceContext";
-import type { Transaction } from "../../types";
+import type { Transaction, TransactionCategory } from "../../types";
 
 type EditTransactionModalProps = {
   open: boolean;
   transaction: Transaction | null;
   onClose: () => void;
+};
+
+type EditFormState = {
+  description: string;
+  category: TransactionCategory | "";
+  type: Transaction["type"];
+  amount: number;
+  date: string;
 };
 
 export const EditTransactionModal = ({
@@ -15,10 +23,10 @@ export const EditTransactionModal = ({
 }: EditTransactionModalProps) => {
   const { theme, updateTransaction } = useFinance();
 
-  const [form, setForm] = useState({
+  const [form, setForm] = useState<EditFormState>({
     description: "",
     category: "",
-    type: "expense" as Transaction["type"],
+    type: "expense",
     amount: 0,
     date: "",
   });
@@ -65,20 +73,28 @@ export const EditTransactionModal = ({
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>,
   ) => {
     const { name, value } = e.target;
+
     setForm((prev) => ({
       ...prev,
-      [name]: name === "amount" ? Number(value) : value,
+      [name]:
+        name === "amount"
+          ? Number(value)
+          : name === "category"
+          ? (value as TransactionCategory | "")
+          : value,
     }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!form.amount || form.amount <= 0 || !form.date) return;
+    if (!form.amount || form.amount <= 0 || !form.date || !form.category) {
+      return;
+    }
 
     updateTransaction(transaction.id, {
       description: form.description.trim() || undefined,
-      category: form.category,
+      category: form.category as TransactionCategory,
       type: form.type,
       amount: form.amount,
       date: new Date(form.date).toISOString(),
