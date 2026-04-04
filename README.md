@@ -90,11 +90,11 @@ The focus is on frontend architecture, UI/UX, state management, and clear presen
   - `role`, `theme`, `loading`.  
   - Derived: `filteredTransactions`, `totals` (income, expenses, balance).
 
-### Data Persistence & Mock API
+### Data Source & Persistence
 
-- Initial data loaded from `public/transactions.json` (mock API style).  
-- On first load, data is stored in `localStorage` under `zorvyn_transactions` and reused later.  
-- `src/data/transactions.ts` provides `initialTransactions` as a fallback.
+- Initial transaction data is loaded from a static JSON file: `public/transactions.json`.  
+- If loading or parsing fails, the app falls back to `initialTransactions` from `src/data/transactions.ts`.  
+- Whenever transactions change (e.g., adding or editing), the latest array is stored in `localStorage` under the key `zorvyn_transactions`, so data persists across reloads without any backend.
 
 ### UI & UX
 
