@@ -12,8 +12,8 @@ A clean, responsive **finance dashboard** built with **React**, **Vite**, **Tail
 
 ## 🔗 Links
 
-> - **GitHub Repository:** https://github.com/AnkitDimri4/zorvyn-finance-dashboard.git  
-> - **Live Demo (Vercel):** 
+> - **GitHub Repository:** https://github.com/AnkitDimri4/zorvyn-finance-dashboard.git
+> - **Live Demo (Vercel):** https://zorvyn-finance-dashboard-lyart.vercel.app/
 
 <img width="1059" height="1000" alt="Screenshot 2026-04-04 121311" src="https://github.com/user-attachments/assets/fb2b879f-e447-4535-a710-d1155c95fb02" />
 <img width="400" height="857" alt="image" src="https://github.com/user-attachments/assets/3043f610-cc9e-4870-a333-7678f82c3c62" />
