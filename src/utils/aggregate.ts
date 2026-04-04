@@ -6,7 +6,6 @@ export const groupByMonth = (transactions: Transaction[]) => {
     { month: string; income: number; expenses: number; balance: number }
   >();
 
-  // Sort by date asc to accumulate balance
   const sorted = [...transactions].sort(
     (a, b) => new Date(a.date).getTime() - new Date(b.date).getTime(),
   );
@@ -86,7 +85,6 @@ export const findHighestSpendingCategory = (transactions: Transaction[]) => {
 };
 
 export const getMonthlyComparison = (transactions: Transaction[]) => {
-  // Compare last month vs previous month total expenses
   const byMonth = new Map<string, { label: string; expenses: number }>();
 
   for (const tx of transactions) {

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "t1",
+    "date": "2026-01-02",
+    "amount": 50000,
+    "category": "Salary",
+    "type": "income",
+    "description": "January salary"
+  },
+  {
+    "id": "t2",
+    "date": "2026-01-03",
+    "amount": 3000,
+    "category": "Food",
+    "type": "expense",
+    "description": "Groceries - supermarket"
+  },
+  {
+    "id": "t3",
+    "date": "2026-01-04",
+    "amount": 15000,
+    "category": "Rent",
+    "type": "expense",
+    "description": "Monthly apartment rent"
+  },
+  {
+    "id": "t4",
+    "date": "2026-01-05",
+    "amount": 1200,
+    "category": "Utilities",
+    "type": "expense",
+    "description": "Electricity bill"
+  },
+  {
+    "id": "t5",
+    "date": "2026-01-06",
+    "amount": 2000,
+    "category": "Travel",
+    "type": "expense",
+    "description": "Cab rides"
+  },
+  {
+    "id": "t6",
+    "date": "2026-01-10",
+    "amount": 8000,
+    "category": "Investments",
+    "type": "expense",
+    "description": "Mutual fund SIP"
+  },
+  {
+    "id": "t7",
+    "date": "2026-01-12",
+    "amount": 5000,
+    "category": "Freelance",
+    "type": "income",
+    "description": "Website landing page project"
+  },
+  {
+    "id": "t8",
+    "date": "2026-01-15",
+    "amount": 2500,
+    "category": "Shopping",
+    "type": "expense",
+    "description": "Clothes"
+  },
+  {
+    "id": "t9",
+    "date": "2026-01-18",
+    "amount": 1200,
+    "category": "Entertainment",
+    "type": "expense",
+    "description": "Movie and snacks"
+  },
+  {
+    "id": "t10",
+    "date": "2026-02-01",
+    "amount": 50000,
+    "category": "Salary",
+    "type": "income",
+    "description": "February salary"
+  },
+  {
+    "id": "t11",
+    "date": "2026-02-02",
+    "amount": 3200,
+    "category": "Food",
+    "type": "expense",
+    "description": "Groceries"
+  },
+  {
+    "id": "t12",
+    "date": "2026-02-03",
+    "amount": 15000,
+    "category": "Rent",
+    "type": "expense",
+    "description": "Monthly rent"
+  },
+  {
+    "id": "t13",
+    "date": "2026-02-05",
+    "amount": 1300,
+    "category": "Utilities",
+    "type": "expense",
+    "description": "Internet bill"
+  },
+  {
+    "id": "t14",
+    "date": "2026-02-08",
+    "amount": 2200,
+    "category": "Travel",
+    "type": "expense",
+    "description": "Weekend trip bus tickets"
+  },
+  {
+    "id": "t15",
+    "date": "2026-02-10",
+    "amount": 8000,
+    "category": "Investments",
+    "type": "expense",
+    "description": "Mutual fund SIP"
+  },
+  {
+    "id": "t16",
+    "date": "2026-02-12",
+    "amount": 6000,
+    "category": "Freelance",
+    "type": "income",
+    "description": "Dashboard project"
+  },
+  {
+    "id": "t17",
+    "date": "2026-02-16",
+    "amount": 2800,
+    "category": "Shopping",
+    "type": "expense",
+    "description": "Accessories"
+  },
+  {
+    "id": "t18",
+    "date": "2026-02-20",
+    "amount": 1500,
+    "category": "Entertainment",
+    "type": "expense",
+    "description": "Concert ticket"
+  },
+  {
+    "id": "t19",
+    "date": "2026-03-01",
+    "amount": 50000,
+    "category": "Salary",
+    "type": "income",
+    "description": "March salary"
+  },
+  {
+    "id": "t20",
+    "date": "2026-03-02",
+    "amount": 3400,
+    "category": "Food",
+    "type": "expense",
+    "description": "Groceries"
+  },
+  {
+    "id": "t21",
+    "date": "2026-03-03",
+    "amount": 15000,
+    "category": "Rent",
+    "type": "expense",
+    "description": "Monthly rent"
+  },
+  {
+    "id": "t22",
+    "date": "2026-03-05",
+    "amount": 1400,
+    "category": "Utilities",
+    "type": "expense",
+    "description": "Water bill"
+  },
+  {
+    "id": "t23",
+    "date": "2026-03-08",
+    "amount": 2600,
+    "category": "Travel",
+    "type": "expense",
+    "description": "Intercity travel"
+  },
+  {
+    "id": "t24",
+    "date": "2026-03-10",
+    "amount": 8000,
+    "category": "Investments",
+    "type": "expense",
+    "description": "Mutual fund SIP"
+  },
+  {
+    "id": "t25",
+    "date": "2026-03-12",
+    "amount": 7000,
+    "category": "Freelance",
+    "type": "income",
+    "description": "React frontend contract"
+  },
+  {
+    "id": "t26",
+    "date": "2026-03-16",
+    "amount": 3000,
+    "category": "Shopping",
+    "type": "expense",
+    "description": "Gadgets"
+  },
+  {
+    "id": "t27",
+    "date": "2026-03-20",
+    "amount": 1800,
+    "category": "Entertainment",
+    "type": "expense",
+    "description": "Streaming subscriptions"
+  }
+]

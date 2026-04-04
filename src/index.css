@@ -24,3 +24,37 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* custom scrollbars */
+.scrollbar-thin {
+  scrollbar-width: thin;     
+  scrollbar-color: #485061 transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+svg:focus,
+g:focus,
+path:focus {
+  outline: none;
+}
