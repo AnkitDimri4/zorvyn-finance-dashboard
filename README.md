@@ -16,8 +16,8 @@ A clean, responsive **finance dashboard** built with **React**, **Vite**, **Tail
 > - **Live Demo (Vercel):** 
 
 <img width="1059" height="1000" alt="Screenshot 2026-04-04 121311" src="https://github.com/user-attachments/assets/fb2b879f-e447-4535-a710-d1155c95fb02" />
-<img width="500" height="857" alt="image" src="https://github.com/user-attachments/assets/3043f610-cc9e-4870-a333-7678f82c3c62" />
-<img width="500" height="993" alt="image" src="https://github.com/user-attachments/assets/071f8576-d1c2-447a-8deb-2a0722a2e4e7" />
+<img width="400" height="857" alt="image" src="https://github.com/user-attachments/assets/3043f610-cc9e-4870-a333-7678f82c3c62" />
+<img width="400" height="993" alt="image" src="https://github.com/user-attachments/assets/071f8576-d1c2-447a-8deb-2a0722a2e4e7" />
 <img width="1059" height="1000" alt="image" src="https://github.com/user-attachments/assets/dd5d2b38-cb9f-48f7-b936-f4f29bd9d528" />
 <img width="1059" height="1000" alt="Screenshot 2026-04-04 125315" src="https://github.com/user-attachments/assets/edf8c6ec-dd90-433f-a6e3-bc4bf18187c2" />
 
