@@ -115,6 +115,8 @@ The focus is on frontend architecture, UI/UX, state management, and clear presen
 
 ```text
 zorvyn-finance-dashboard
+├── Dockerfile
+├── .dockerignore
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -161,6 +163,23 @@ zorvyn-finance-dashboard
         └── insights/
             └── InsightsSection.tsx
 ```
+---
+
+## Docker
+
+A simple Docker setup is included to build and serve the production bundle with Nginx.
+
+```bash
+# Build the image
+docker build -t zorvyn-finance-dashboard .
+
+# Run the container
+docker run -p 8080:80 zorvyn-finance-dashboard
+```
+
+Then open: http://localhost:8080
+
+<img width="600" height="658" alt="image" src="https://github.com/user-attachments/assets/52a19f79-4c76-46da-ad1c-ce0b716320a0" />
 
 ---
 
@@ -230,4 +249,5 @@ Full‑Stack & AI Developer
 <div align="center">
 Built and designed by <strong>Ankit Dimri</strong> &copy; 2026
 </div>
+
 ***
